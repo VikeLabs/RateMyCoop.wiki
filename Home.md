@@ -7,6 +7,8 @@ RateMyCoop is a website for UVic students to rate their co-ops in order to help 
 RateMyCoop uses the MEVN stack. MEVN stands for MongoDB, Express.js, VueJS, Node.js. Currently, RateMyCoop uses Bootstrap (not BootstrapVue) for the component design.
 
 ## Plan
+We decided to focus on a desktop version, and make the components as resizable as possible for a future mobile webpage. 
+
 The RateMyCoop site opens on the home page, where there is a short blurb explaining the website and easy access to searching for a review. 
 
 All pages will have a header/footer with the header containing a link back to the homepage, search review page, create review page, and account (if implemented). The footer will contain links to an about us page, RateMyCoop GitHub, and VikeLabs website.
@@ -14,6 +16,8 @@ All pages will have a header/footer with the header containing a link back to th
 The create review will have fields for company, job title, university program, academic year, length of co-op, a 5-star rating for enjoyment, personal growth, and support. Their will also be a text box for further comments or descriptions the reviewer wishes to include. We decided not to include a field for the wage the reviewer may not be comfortable revealing that, and as wages frequently change and the current year's are easily accessible from the internal co-op board. The create review page will also have a create button once all the fields are complete. 
 
 The search review page will have a search bar for keywords, and some type of filter for searching specific fields. Still need to decide what type of information will be displayed about a review right on this page and how many reviews should be displayed on one page before paging the results. Ideally, each review result will be able to be made full-screen to see all the details of the review. 
+
+The FAQ page is to answer expected questions about how to use the website.
 
 There may be an about us page and a user profile page. There may also be pages for editing a review and reviewing overall company information (and associated reviews). 
 
